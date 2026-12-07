@@ -61,4 +61,4 @@ The visual direction is an editorial engineering portfolio: charcoal canvas, war
 
 ## Current status
 
-Source files are prepared for the first repository commit. GitHub publication and GitHub Pages deployment are not yet complete.
+Source files are committed to the `main` branch. GitHub Pages has not yet been enabled; browser/device visual review is still pending.
