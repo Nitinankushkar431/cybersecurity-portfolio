@@ -19,6 +19,7 @@
     <nav class="nav" aria-label="Main navigation">
       <a href="#profile">Profile</a>
       <a href="#experience">Experience</a>
+      <a href="#research">Research</a>
       <a href="#capabilities">Expertise</a>
       <a href="#leadership">Leadership</a>
       <a href="#independent-work">Independent work</a>
@@ -301,9 +302,251 @@
       </div>
     </section>
 
+
+    <section class="section research-section" id="research">
+      <div class="wrap">
+        <div class="section-heading"><span>03 / SECURITY RESEARCH</span><span>PROBLEM → ARCHITECTURE → VERIFICATION</span></div>
+        <div class="research-intro">
+          <div>
+            <span class="feature-label">SECURITY RESEARCH & ARCHITECTURE BRIEFS</span>
+            <h2>Understand the failure.<br><em>Design the control.</em></h2>
+          </div>
+          <div class="research-intro-copy">
+            <p>Problem-led research into current enterprise security challenges across AI systems, identity, cloud, software supply chains, connected products and cryptography.</p>
+            <p>Each brief connects a real-world risk pattern to a conceptual attack or data-flow model, the controls that should interrupt it, and the tests that can provide evidence of effectiveness.</p>
+          </div>
+        </div>
+
+        <div class="research-method">
+          <div><span>01</span><b>Observe</b><small>Market signal and real-world failure pattern</small></div>
+          <div><span>02</span><b>Model</b><small>Actors, trust boundaries and data flows</small></div>
+          <div><span>03</span><b>Design</b><small>Preventive, detective and recovery controls</small></div>
+          <div><span>04</span><b>Verify</b><small>Abuse cases, negative tests and evidence</small></div>
+        </div>
+
+        <div class="research-signal-heading"><span>MARKET SIGNALS / INDIA & GLOBAL</span><span>SELECTED SOURCES · 2025—2026</span></div>
+        <div class="research-signals">
+          <article><strong>96%</strong><p>of Indian security and finance leaders expect cybersecurity budgets to increase in 2027.</p><small>PwC India · 99 Indian business and technology leaders</small></article>
+          <article><strong>53%</strong><p>of Indian security and technology leaders identify attacks targeting AI systems as a threat they are least prepared to handle.</p><small>PwC India · 2027 Global Digital Trust Insights</small></article>
+          <article><strong>52 / 43 / 38%</strong><p>of Indian cybersecurity professionals identify AI, cloud security and application security among the skills most needed by their teams.</p><small>ISC2 India findings · 524 respondents</small></article>
+          <article><strong>62%</strong><p>of surveyed Indian enterprises report active AI and GenAI projects, widening the environment that needs to be governed.</p><small>DSCI / SANS · 2025—2026</small></article>
+        </div>
+        <p class="research-method-note">Survey figures are shown with their source population. PwC, ISC2 and DSCI use different respondent groups and question wording; the percentages are not directly comparable. CrowdStrike telemetry figures below describe CrowdStrike-observed activity, not all global incidents.</p>
+
+        <div class="research-track-heading">
+          <div><span>TRACK A / AI SECURITY</span><h3>AI & autonomous systems</h3></div>
+          <p>Security boundaries for agents, retrieval pipelines, employee AI use, synthetic identity and machine-speed attack activity.</p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-card-top"><span>AI / 01</span><span>AGENTIC SYSTEMS · MCP</span></div>
+            <h4>Uncontrolled agentic AI & MCP supply-chain abuse</h4>
+            <p class="research-summary">An enterprise agent may read untrusted email, documents or web content, then call tools that reach ticketing systems, databases and business APIs. A malicious document or compromised MCP server can influence the agent’s next action. The risk becomes material when several tools inherit a shared, over-privileged identity.</p>
+            <div class="research-context"><b>Why it matters</b><p>Prompt injection is not only a model-output problem: in an agent workflow it can redirect tool selection and multi-step actions. IBM reports that 92% of organisations in its AI-related breach group lacked proper AI access controls. PwC found 53% of Indian respondents least prepared for attacks targeting AI systems.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL ATTACK FLOW / UNTRUSTED CONTENT TO PRIVILEGED ACTION</figcaption>
+              <div class="flow-diagram" role="img" aria-label="Untrusted email or document flows into an AI agent, which invokes a compromised or over-privileged MCP server, leading to an enterprise API, database or workflow action.">
+                <div class="flow-node"><small>01 / INPUT</small><b>Untrusted<br>content</b><em>Email · web · file</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / REASON</small><b>Agent<br>runtime</b><em>Goal hijack</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / TOOL</small><b>MCP server<br>or tool</b><em>Excess privilege</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / IMPACT</small><b>Enterprise<br>action</b><em>Read · write · send</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Maintain an approved MCP-server inventory; pin reviewed tool schemas; use per-tool identities and short-lived, narrowly scoped tokens; enforce authorisation at the API or data layer; validate tool parameters and outputs; require explicit approval for high-impact actions; log invocations centrally.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Inject hostile instructions through a retrieved document; attempt a cross-tool token replay; change a tool schema after approval; confirm that unauthorised writes fail at the downstream resource, not only in the agent UI.</p></div>
+            <div class="research-references"><a href="https://genai.owasp.org/top-10-for-agentic-applications-2026/" target="_blank" rel="noreferrer">OWASP Agentic Applications Top 10 · 2026</a><a href="https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html" target="_blank" rel="noreferrer">OWASP MCP Security Cheat Sheet</a><a href="https://www.ibm.com/think/insights/every-ai-agent-followed-rules-data-still-leaked" target="_blank" rel="noreferrer">IBM · AI access-control analysis</a><a href="https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html" target="_blank" rel="noreferrer">PwC India · 1 Dec 2026</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>AI / 02</span><span>RAG · DATA INTEGRITY</span></div>
+            <h4>Data & RAG knowledge-base poisoning</h4>
+            <p class="research-summary">A retrieval-augmented generation system inherits the trust weaknesses of every source connected to its corpus. A poisoned wiki page, PDF, connector or external feed can be parsed, embedded and retrieved as apparently relevant context. If source permissions and provenance are lost during ingestion, the model may expose or act on content that the requesting user should not receive.</p>
+            <div class="research-context"><b>Why it matters</b><p>PwC’s 2027 India findings place data poisoning first among the AI-enabled attack concerns cited in its survey (58%). OWASP’s RAG guidance treats the pipeline—from ingestion and embeddings to retrieval, generation and downstream tools—as a distributed attack surface.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL DATA FLOW / DOCUMENT TO MODEL CONTEXT</figcaption>
+              <div class="flow-diagram" role="img" aria-label="A source document enters an ingestion and embedding pipeline, is stored in a vector database, retrieved into model context, and influences a generated answer or tool action.">
+                <div class="flow-node"><small>01 / SOURCE</small><b>Wiki · PDF<br>connector</b><em>Source trust</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / INGEST</small><b>Parse &<br>embed</b><em>Poisoned chunk</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>03 / STORE</small><b>Vector<br>index</b><em>ACL metadata</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / USE</small><b>Model<br>context</b><em>Answer · action</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Verify source identity and document integrity at ingestion; quarantine untrusted or changed content; preserve ownership, classification and tenant metadata per chunk; enforce retrieval-time authorisation; monitor index changes; return source attribution; validate outputs before downstream actions.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Insert a poisoned document, alter a source after approval, and query across tenant boundaries. Confirm that untrusted chunks are quarantined, access filters are enforced and every answer can be traced to authorised source documents.</p></div>
+            <div class="research-references"><a href="https://cheatsheetseries.owasp.org/cheatsheets/RAG_Security_Cheat_Sheet.html" target="_blank" rel="noreferrer">OWASP RAG Security Cheat Sheet</a><a href="https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html" target="_blank" rel="noreferrer">PwC India · AI threat concerns</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>AI / 03</span><span>SHADOW AI · DATA PROTECTION</span></div>
+            <h4>Shadow AI & uncontrolled sensitive-data leakage</h4>
+            <p class="research-summary">Employees can move business data into unsanctioned copilots, browser extensions, personal AI accounts and API wrappers without a managed identity, retention policy or enterprise audit trail. The exposure is not limited to prompts: uploaded files, code snippets, retrieved records and generated outputs may cross organisational boundaries.</p>
+            <div class="research-context"><b>Why it matters</b><p>DSCI reports that 62% of surveyed Indian enterprises run active AI/GenAI projects. In ISC2’s India respondent group, 31% reported AI-related data leakage during the preceding year. The populations and survey methods differ, so these figures describe adoption and reported events separately.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL DATA FLOW / EMPLOYEE TO EXTERNAL AI SERVICE</figcaption>
+              <div class="flow-diagram" role="img" aria-label="An employee endpoint sends enterprise text or files to an unsanctioned AI application, which forwards data to an external model and storage service beyond enterprise visibility.">
+                <div class="flow-node"><small>01 / USER</small><b>Employee<br>endpoint</b><em>Prompt · file</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / ACCESS</small><b>Unapproved<br>AI tool</b><em>Personal tenant</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / EGRESS</small><b>External<br>API</b><em>Unseen transfer</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / EXPOSURE</small><b>Model &<br>storage</b><em>Retention · reuse</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Discover AI applications and API usage; establish approved enterprise AI entry points; route sensitive requests through an AI gateway; classify and redact sensitive content; apply tenant-aware identity and data-loss controls; restrict unmanaged egress; preserve telemetry for prompts, uploads and tool calls.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Attempt to submit synthetic secrets and classified sample data through approved and unapproved routes. Confirm that discovery, policy enforcement, redaction, block events and exception handling are visible to security operations.</p></div>
+            <div class="research-references"><a href="https://www.dsci.in/resource/content/indian-cyber-security-skilling-landscape-2025-2026" target="_blank" rel="noreferrer">DSCI / SANS · India skilling report 2025—26</a><a href="https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai" target="_blank" rel="noreferrer">ISC2 · India workforce findings</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>AI / 04</span><span>DEEPFAKE · IDENTITY FRAUD</span></div>
+            <h4>Deepfake, voice-cloning & synthetic identity fraud</h4>
+            <p class="research-summary">A convincing voice or video imitation can be used to impersonate an executive, customer, recruiter or helpdesk requester. The failure occurs when a high-risk action relies on recognising a voice or face rather than verifying the person, device, transaction and independent approval path.</p>
+            <div class="research-context"><b>Why it matters</b><p>ISC2’s India workforce analysis reports that 30% of its Indian cybersecurity respondents experienced deepfake-related events in the preceding year, while 41% reported AI-driven social-engineering attacks. These are respondent-reported experiences, not a census of Indian organisations.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL FRAUD FLOW / IMPERSONATION TO BUSINESS ACTION</figcaption>
+              <div class="flow-diagram" role="img" aria-label="Public audio or video is used to create a synthetic persona, which contacts a human or automated verification workflow, potentially triggering a payment, account reset or sensitive disclosure.">
+                <div class="flow-node"><small>01 / MATERIAL</small><b>Public voice<br>or video</b><em>Training sample</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / SPOOF</small><b>Synthetic<br>persona</b><em>Voice · video</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / TRUST</small><b>Human or<br>helpdesk</b><em>Weak verification</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / ACTION</small><b>Payment /<br>account change</b><em>Fraud · takeover</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Do not use voice familiarity as an authenticator. Require phishing-resistant MFA for account access; use a known out-of-band channel for sensitive requests; bind approval to transaction details; apply dual control for payment or access changes; use risk-based liveness and identity checks as one signal, not the sole control.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Run a controlled impersonation exercise against helpdesk and finance workflows. Test callback independence, transaction-bound approvals, dual authorisation, recovery paths and the audit evidence retained for each decision.</p></div>
+            <div class="research-references"><a href="https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai" target="_blank" rel="noreferrer">ISC2 · India workforce findings</a><a href="https://www.nist.gov/publications/zero-trust-architecture" target="_blank" rel="noreferrer">NIST SP 800-207 · Zero Trust Architecture</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>AI / 05</span><span>AUTOMATED EXPLOITATION · DETECTION</span></div>
+            <h4>Machine-speed automated exploitation & adaptive malware</h4>
+            <p class="research-summary">Automation can compress reconnaissance, vulnerability discovery, exploit selection and post-compromise activity. The practical challenge is the time available to understand exposure and contain a chain that moves across internet-facing services, identities, endpoints and cloud workloads. Static signatures alone cannot provide sufficient context for every stage.</p>
+            <div class="research-context"><b>Why it matters</b><p>In its 2026 Global Threat Report, CrowdStrike reported an 89% increase in attacks by AI-enabled adversaries and a fastest recorded eCrime breakout time of 27 seconds. ISC2’s India respondent group also reported suspected AI-powered cyberattacks (26%) in the preceding year.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL ATTACK FLOW / RECONNAISSANCE TO LATERAL MOVEMENT</figcaption>
+              <div class="flow-diagram" role="img" aria-label="Automated reconnaissance identifies an exposed asset, exploitation obtains initial access, identity or endpoint abuse enables movement, and the attacker reaches business data or critical services.">
+                <div class="flow-node"><small>01 / DISCOVER</small><b>Recon &<br>exposure</b><em>Internet-facing</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / EXPLOIT</small><b>Vulnerability<br>or payload</b><em>Initial access</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / MOVE</small><b>Identity &<br>endpoint</b><em>Privilege · pivot</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / IMPACT</small><b>Data &<br>services</b><em>Disruption · loss</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Maintain continuous external-asset and software exposure inventories; prioritise vulnerabilities using exploitability and business criticality; apply tested compensating controls; correlate identity, endpoint, network and cloud telemetry; automate low-risk containment with rollback and approval gates for disruptive actions.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Replay safe attack simulations across exposed services and identities. Measure time to detect, time to contain, telemetry coverage, alert fidelity and whether automated actions remain inside approved blast-radius limits.</p></div>
+            <div class="research-references"><a href="https://www.crowdstrike.com/en-us/global-threat-report." target="_blank" rel="noreferrer">CrowdStrike · 2026 Global Threat Report</a><a href="https://www.isc2.org/Insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai" target="_blank" rel="noreferrer">ISC2 · India workforce findings</a></div>
+          </article>
+        </div>
+
+        <div class="research-track-heading research-track-core">
+          <div><span>TRACK B / ENTERPRISE SECURITY</span><h3>Core cybersecurity & connected enterprise</h3></div>
+          <p>Identity-first access, cloud configuration, software provenance, cyber-physical boundaries and cryptographic transition.</p>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <div class="research-card-top"><span>CORE / 01</span><span>IDENTITY · NHI · ZERO TRUST</span></div>
+            <h4>Malware-free identity attacks & non-human identity sprawl</h4>
+            <p class="research-summary">Attackers can use stolen sessions, OAuth grants, application secrets and workload credentials to access cloud or SaaS resources through legitimate authentication paths. Service principals, API keys and service accounts often have long lifetimes, broad permissions and weaker lifecycle oversight than human identities.</p>
+            <div class="research-context"><b>Why it matters</b><p>CrowdStrike reported that 82% of its detections in 2025 were malware-free, with adversaries using valid credentials, trusted identity flows and approved SaaS integrations. This is CrowdStrike telemetry, not a universal incident-rate estimate.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL ATTACK FLOW / TOKEN ABUSE TO RESOURCE ACCESS</figcaption>
+              <div class="flow-diagram" role="img" aria-label="A stolen session token or workload secret is used by a non-human identity, passes an overly broad authorization path, and reaches cloud APIs or business data.">
+                <div class="flow-node flow-node-risk"><small>01 / CREDENTIAL</small><b>Token /<br>secret theft</b><em>Session · OAuth</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>02 / PRINCIPAL</small><b>Workload<br>identity</b><em>Service account</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / AUTHZ</small><b>Broad role<br>or scope</b><em>Privilege abuse</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / RESOURCE</small><b>Cloud / SaaS<br>API</b><em>Data · action</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Inventory human and non-human identities; assign accountable owners; prefer managed identities or workload federation over static secrets; use short-lived credentials and audience validation; scope permissions per workload; review role grants; monitor token use and risky service principals; apply resource-level authorisation.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Test expired, replayed and wrong-audience tokens; attempt cross-workload access; check orphaned service principals and stale secrets; confirm that role changes, credential rotation and revocation are enforced and logged.</p></div>
+            <div class="research-references"><a href="https://www.crowdstrike.com/en-us/global-threat-report." target="_blank" rel="noreferrer">CrowdStrike · 2026 Global Threat Report</a><a href="https://learn.microsoft.com/en-us/entra/workload-id/workload-identities-overview" target="_blank" rel="noreferrer">Microsoft · Workload identities</a><a href="https://www.nist.gov/publications/zero-trust-architecture" target="_blank" rel="noreferrer">NIST SP 800-207</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>CORE / 02</span><span>CLOUD · CONFIGURATION · IAM</span></div>
+            <h4>Cloud misconfigurations & cross-domain security silos</h4>
+            <p class="research-summary">Cloud exposure often results from a chain of individually plausible configuration choices: a public endpoint, an over-permissive role, a weak workload boundary or an API that trusts the wrong identity. When cloud, application and identity telemetry are managed separately, teams may see isolated alerts rather than the complete attack path.</p>
+            <div class="research-context"><b>Why it matters</b><p>In PwC’s 2027 India survey, cloud-related threats followed AI attacks as a preparedness gap (47%). DSCI reports that 58% of surveyed enterprises lack professionals with cross-domain capability spanning cloud, applications and identity.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL EXPOSURE FLOW / CONFIGURATION TO DATA PLANE</figcaption>
+              <div class="flow-diagram" role="img" aria-label="An infrastructure-as-code or console change creates an exposed service or permissive identity, which enables cross-domain access to a workload and data store.">
+                <div class="flow-node"><small>01 / CHANGE</small><b>IaC / cloud<br>console</b><em>Configuration</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>02 / GAP</small><b>Public API /<br>wide IAM</b><em>Misconfiguration</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / PATH</small><b>Workload &<br>identity</b><em>Trust boundary</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / DATA</small><b>Storage /<br>service</b><em>Exposure</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Use policy-as-code and pre-deployment checks; continuously assess cloud configuration and attack paths; analyse effective IAM permissions; apply resource-level identity and private connectivity; centralise audit and flow telemetry; assign finding ownership and prioritise remediation by business impact.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Deploy safe misconfiguration fixtures in a lab and confirm they are blocked before release or detected quickly after deployment. Test least privilege, private endpoint reachability, cross-account access and alert correlation from identity through workload to data.</p></div>
+            <div class="research-references"><a href="https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html" target="_blank" rel="noreferrer">PwC India · Cloud preparedness</a><a href="https://www.dsci.in/resource/content/indian-cyber-security-skilling-landscape-2025-2026" target="_blank" rel="noreferrer">DSCI / SANS · Cross-domain skills</a><a href="https://www.nist.gov/publications/zero-trust-architecture" target="_blank" rel="noreferrer">NIST SP 800-207 · Zero Trust</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>CORE / 03</span><span>SOFTWARE SUPPLY CHAIN · DEVSECOPS</span></div>
+            <h4>Software supply-chain & third-party fragility</h4>
+            <p class="research-summary">A trusted application can inherit risk from a compromised maintainer account, dependency, build runner, package registry, signing process or managed service. If an organisation verifies only the final application and not the provenance of the components and build steps, malicious changes may enter through an approved delivery path.</p>
+            <div class="research-context"><b>Why it matters</b><p>PwC’s 2027 India survey found 41% of Indian respondents identify third-party breaches among the threats they are least prepared to address. NIST SP 800-204D describes security measures across source, build, package and deployment stages of CI/CD pipelines.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL BUILD FLOW / THIRD-PARTY INPUT TO PRODUCTION</figcaption>
+              <div class="flow-diagram" role="img" aria-label="A third-party dependency or maintainer change enters source control, moves through a CI build system and artifact registry, then is deployed to a production service.">
+                <div class="flow-node flow-node-risk"><small>01 / INPUT</small><b>Vendor /<br>dependency</b><em>Upstream risk</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>02 / SOURCE</small><b>Repository &<br>CI runner</b><em>Build process</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>03 / ARTIFACT</small><b>Package &<br>provenance</b><em>SBOM · signature</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / RELEASE</small><b>Production<br>workload</b><em>Downstream use</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Generate and retain SBOMs; pin and review dependencies; protect source and build identities; isolate build runners; produce signed provenance and attestations; verify signatures before deployment; scan dependencies and container images; track vendor access and vulnerability disclosure.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Introduce a known vulnerable dependency and a tampered artifact in a controlled pipeline. Confirm that policy blocks the build or deployment, signatures and provenance are checked, and an SBOM can identify affected releases.</p></div>
+            <div class="research-references"><a href="https://csrc.nist.gov/pubs/sp/800/204/d/final" target="_blank" rel="noreferrer">NIST SP 800-204D · DevSecOps supply-chain security</a><a href="https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html" target="_blank" rel="noreferrer">PwC India · Third-party preparedness</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>CORE / 04</span><span>IT / OT · CONNECTED PRODUCTS</span></div>
+            <h4>IT/OT convergence & connected-product exposure</h4>
+            <p class="research-summary">Remote maintenance, vendor access, cloud APIs and enterprise identity can connect business IT to vehicles, factory systems and medical devices. A weakness in an enterprise-facing gateway may create a path toward systems where availability, integrity and physical safety matter as much as confidentiality.</p>
+            <div class="research-context"><b>Why it matters</b><p>DSCI reports difficulty recruiting OT/ICS security specialists among 41% of surveyed providers and 23% of surveyed enterprises. NIST SP 800-82 Rev. 4 is currently an initial public draft (September 2026); it explicitly treats OT performance, reliability and safety constraints. FDA issued updated final medical-device cybersecurity guidance in February 2026.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL ZONE FLOW / ENTERPRISE TO CYBER-PHYSICAL SYSTEM</figcaption>
+              <div class="flow-diagram" role="img" aria-label="A corporate IT or vendor identity reaches a controlled remote-access gateway, crosses a segmented OT or device zone, and interacts with a controller or connected product.">
+                <div class="flow-node"><small>01 / ORIGIN</small><b>IT / vendor<br>identity</b><em>Remote access</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>02 / GATE</small><b>Jump host /<br>DMZ</b><em>Brokered access</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-risk"><small>03 / ZONE</small><b>OT / device<br>network</b><em>Segmented zone</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / PROCESS</small><b>Controller /<br>device</b><em>Physical effect</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Maintain passive asset visibility; separate enterprise, DMZ and OT/device zones; broker and time-limit vendor access; enforce strong identity and session recording; allow only required protocols and flows; monitor passively where active scanning could affect safety; maintain tested recovery and product update processes.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Test the permitted remote-access path, denied cross-zone flows, vendor account expiry, protocol allowlists and recovery procedures in a representative lab. Validate that security testing does not disrupt safety or availability requirements.</p></div>
+            <div class="research-references"><a href="https://csrc.nist.gov/pubs/sp/800/82/r4/ipd" target="_blank" rel="noreferrer">NIST SP 800-82 Rev. 4 · Initial Public Draft, Sep 2026</a><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket" target="_blank" rel="noreferrer">FDA · Medical-device cybersecurity guidance, Feb 2026</a><a href="https://www.dsci.in/resource/content/indian-cyber-security-skilling-landscape-2025-2026" target="_blank" rel="noreferrer">DSCI / SANS · OT/ICS hiring difficulty</a></div>
+          </article>
+
+          <article class="research-card">
+            <div class="research-card-top"><span>CORE / 05</span><span>CRYPTOGRAPHY · POST-QUANTUM</span></div>
+            <h4>Cryptographic sprawl & post-quantum readiness</h4>
+            <p class="research-summary">Enterprises often lack a complete inventory of where cryptography is used across TLS endpoints, certificates, libraries, devices, backups and third-party services. Long-lived sensitive information creates a “harvest now, decrypt later” concern: encrypted data collected today may be exposed if the algorithms protecting it become practically vulnerable in the future.</p>
+            <div class="research-context"><b>Why it matters</b><p>PwC’s 2027 India findings report that 30% of surveyed organisations are implementing quantum-resistant measures and 37% are piloting them. DSCI reports advanced-cryptography and post-quantum hiring difficulty among 32% of surveyed enterprises. NIST published its transition roadmap, NIST IR 8547, in October 2026.</p></div>
+            <figure class="research-figure">
+              <figcaption>CONCEPTUAL MIGRATION FLOW / CRYPTO INVENTORY TO PQC</figcaption>
+              <div class="flow-diagram" role="img" aria-label="Cryptographic discovery inventories certificates, protocols and algorithms, classifies the data and system risk, plans compatible migration, then validates hybrid or post-quantum algorithms in target systems.">
+                <div class="flow-node"><small>01 / DISCOVER</small><b>Crypto<br>inventory</b><em>TLS · PKI · device</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>02 / CLASSIFY</small><b>Data &<br>system risk</b><em>Retention · lifespan</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node"><small>03 / MIGRATE</small><b>Crypto-agile<br>design</b><em>Hybrid transition</em></div><span class="flow-arrow">→</span>
+                <div class="flow-node flow-node-impact"><small>04 / VALIDATE</small><b>PQC-ready<br>services</b><em>Interop · performance</em></div>
+              </div>
+            </figure>
+            <div class="research-controls"><b>ARCHITECTURE RESPONSE</b><p>Build an inventory of algorithms, keys, certificates, protocols and owners; classify data by sensitivity and required confidentiality lifetime; prioritise long-lived and high-value systems; design crypto-agility into applications and devices; plan vendor and PKI dependencies; test approved post-quantum standards and interoperability.</p></div>
+            <div class="research-validation"><b>VERIFY</b><p>Scan representative domains, APIs, repositories and device builds for cryptographic usage. Test certificate rotation, algorithm negotiation, hybrid handshakes where applicable, key lifecycle, performance, interoperability and rollback before migration waves.</p></div>
+            <div class="research-references"><a href="https://csrc.nist.gov/pubs/ir/8547/final" target="_blank" rel="noreferrer">NIST IR 8547 · Transition to PQC standards, Oct 2026</a><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noreferrer">NIST · Post-Quantum Cryptography standards</a><a href="https://www.pwc.in/press-releases/2026/ai-security-emerges-as-the-biggest-cyber-preparedness-gap-as-96-of-indian-organisations-plan-higher-cyber-budgets-pwc.html" target="_blank" rel="noreferrer">PwC India · Quantum readiness</a><a href="https://www.dsci.in/resource/content/indian-cyber-security-skilling-landscape-2025-2026" target="_blank" rel="noreferrer">DSCI / SANS · Cryptography skill gap</a></div>
+          </article>
+        </div>
+
+        <div class="research-disclaimer">
+          <b>RESEARCH SCOPE & LIMITATIONS</b>
+          <p>These are analytical briefs based on public reports, standards and security guidance. The diagrams are conceptual reference flows, not reverse-engineered customer architectures or representations of a specific breach. Market figures retain the source’s date and respondent context; they should not be treated as universal incident rates. Architecture responses are design proposals that require system-specific threat modelling, safety analysis and validation before implementation.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="section capabilities-section" id="capabilities">
       <div class="wrap">
-        <div class="section-heading"><span>03 / TECHNICAL EXPERTISE</span><span>METHODS · TOOLS · STANDARDS</span></div>
+        <div class="section-heading"><span>04 / TECHNICAL EXPERTISE</span><span>METHODS · TOOLS · STANDARDS</span></div>
         <div class="experience-intro">
           <h2>Technical range.<br><em>Evidence in context.</em></h2>
           <p>Technologies and standards are grouped by the work they supported. This is not a claim of equal depth across every item.</p>
@@ -321,7 +564,7 @@
 
     <section class="section leadership-section" id="leadership">
       <div class="wrap">
-        <div class="section-heading"><span>04 / LEADERSHIP & KNOWLEDGE SHARING</span><span>ENGINEERING ENABLEMENT</span></div>
+        <div class="section-heading"><span>05 / LEADERSHIP & KNOWLEDGE SHARING</span><span>ENGINEERING ENABLEMENT</span></div>
         <div class="experience-intro">
           <h2>Build capability.<br><em>Make knowledge reusable.</em></h2>
           <p>Technical leadership across project delivery, customer communication, mentoring, training and internal engineering tools.</p>
@@ -339,7 +582,7 @@
 
     <section class="section development-section">
       <div class="wrap">
-        <div class="section-heading"><span>05 / RECOGNITION & DEVELOPMENT</span><span>CONTINUOUS PRACTICE</span></div>
+        <div class="section-heading"><span>06 / RECOGNITION & DEVELOPMENT</span><span>CONTINUOUS PRACTICE</span></div>
         <div class="development-grid">
           <div class="recognition-panel">
             <span class="feature-label">RECOGNITION</span>
@@ -358,7 +601,7 @@
 
     <section class="section independent-section" id="independent-work">
       <div class="wrap">
-        <div class="section-heading"><span>06 / INDEPENDENT ENGINEERING</span><span>PERSONAL WORK · SEPARATE FROM CLIENT DELIVERY</span></div>
+        <div class="section-heading"><span>07 / INDEPENDENT ENGINEERING</span><span>PERSONAL WORK · SEPARATE FROM CLIENT DELIVERY</span></div>
         <div class="experience-intro">
           <h2>Independent work,<br><em>built with evidence.</em></h2>
           <p>Personal projects follow a separate engineering lifecycle. Their status is shown as it stands today; planned scope is not presented as completed implementation.</p>
