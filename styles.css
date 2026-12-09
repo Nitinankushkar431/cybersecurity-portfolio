@@ -291,3 +291,102 @@ img { display: block; max-width: 100%; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Security Research & Architecture Briefs */
+.research-section { background: #f6f7f5; }
+.research-section>.wrap>.section-heading { border-color: #d4dcda; }
+.research-intro { display: grid; grid-template-columns: 1.1fr .9fr; gap: 65px; align-items: end; padding: 48px 0 36px; }
+.research-intro .feature-label { color: var(--accent-dark); }
+.research-intro h2 { margin-top: 14px; font: 700 clamp(36px,4.5vw,54px)/1.12 var(--display); letter-spacing: -2.4px; }
+.research-intro-copy p { margin: 0 0 12px; color: #5d6d79; font-size: 12px; line-height: 1.9; }
+.research-intro-copy p:first-child { color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.research-method { display: grid; grid-template-columns: repeat(4,1fr); border-block: 1px solid #d5ddda; margin-bottom: 38px; }
+.research-method>div { display: grid; grid-template-columns: 30px 1fr; gap: 3px 9px; padding: 16px 15px 16px 0; border-right: 1px solid #d5ddda; }
+.research-method>div+div { padding-left: 15px; }
+.research-method>div:last-child { border-right: 0; }
+.research-method span { grid-row: span 2; color: var(--gold); font: 10px var(--mono); padding-top: 2px; }
+.research-method b { font: 700 12px var(--display); }
+.research-method small { color: #7b8890; font-size: 9px; line-height: 1.5; }
+.research-signal-heading { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 12px; color: #71818c; font: 8px var(--mono); letter-spacing: 1px; }
+.research-signals { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.research-signals article { min-height: 150px; padding: 17px; background: var(--ink); color: white; }
+.research-signals strong { display: block; color: #c6ddd5; font: 700 27px var(--display); letter-spacing: -1.3px; }
+.research-signals p { margin: 9px 0 11px; color: #e0e6e8; font-size: 9px; line-height: 1.65; }
+.research-signals small { display: block; color: #9eafb9; font: 7px/1.5 var(--mono); }
+.research-method-note { margin: 12px 0 40px; color: #849097; font-size: 9px; line-height: 1.65; }
+.research-track-heading { display: flex; justify-content: space-between; align-items: end; gap: 35px; padding: 25px 0 17px; border-bottom: 1px solid #cbd5d2; margin: 8px 0 14px; }
+.research-track-heading>div>span { color: var(--accent-dark); font: 8px var(--mono); letter-spacing: 1.2px; }
+.research-track-heading h3 { margin: 7px 0 0; color: var(--ink); font: 700 27px var(--display); letter-spacing: -.9px; }
+.research-track-heading>p { max-width: 350px; margin: 0 0 3px; color: #687681; font-size: 10px; line-height: 1.8; }
+.research-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.research-card { min-width: 0; padding: 21px 21px 18px; background: #fff; border: 1px solid #d8dfdc; display: flex; flex-direction: column; }
+.research-card-top { display: flex; justify-content: space-between; gap: 10px; color: #84919a; font: 7px var(--mono); letter-spacing: .9px; }
+.research-card-top span:first-child { color: var(--gold); font-size: 9px; }
+.research-card h4 { margin: 15px 0 9px; color: var(--ink); font: 700 18px/1.3 var(--display); letter-spacing: -.45px; }
+.research-summary { margin: 0; color: #63717d; font-size: 10.5px; line-height: 1.8; }
+.research-context { margin-top: 13px; padding: 11px 12px; background: #f3f6f4; border-left: 2px solid var(--gold); }
+.research-context>b, .research-controls>b, .research-validation>b { display: block; margin-bottom: 5px; color: var(--accent-dark); font: 8px var(--mono); letter-spacing: .8px; }
+.research-context p, .research-controls p, .research-validation p { margin: 0; color: #687681; font-size: 9.5px; line-height: 1.75; }
+.research-figure { margin: 15px 0 0; padding: 12px 10px 10px; background: #eef2f0; border: 1px solid #e1e7e4; }
+.research-figure figcaption { margin-bottom: 10px; color: #7b898f; font: 7px var(--mono); letter-spacing: .65px; }
+.flow-diagram { display: grid; grid-template-columns: minmax(0,1fr) 12px minmax(0,1fr) 12px minmax(0,1fr) 12px minmax(0,1fr); align-items: center; gap: 3px; }
+.flow-node { min-height: 70px; min-width: 0; padding: 8px 6px; display: flex; flex-direction: column; justify-content: center; background: #fff; border: 1px solid #cbd8d3; }
+.flow-node small { color: #83908e; font: 6px var(--mono); letter-spacing: .45px; }
+.flow-node b { margin-top: 5px; color: #223444; font: 700 9px/1.3 var(--display); overflow-wrap: anywhere; }
+.flow-node em { margin-top: 4px; color: #7e8c91; font: normal 6.5px/1.35 var(--mono); overflow-wrap: anywhere; }
+.flow-node-risk { background: #fff8f1; border-color: #dfc7ac; }
+.flow-node-risk small { color: #a47b4a; }
+.flow-node-impact { background: #edf4f2; border-color: #9dbbb2; }
+.flow-node-impact small { color: #4e7d73; }
+.flow-arrow { color: #9aa8a4; text-align: center; font: 11px var(--mono); }
+.research-controls, .research-validation { margin-top: 13px; }
+.research-controls p, .research-validation p { font-size: 9px; }
+.research-validation { padding-top: 11px; border-top: 1px solid #e6ebe8; }
+.research-validation>b { color: #9a7b50; }
+.research-references { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 14px; padding-top: 11px; border-top: 1px solid #e6ebe8; }
+.research-references a { color: #3e7373; font-size: 8px; line-height: 1.5; font-weight: 600; text-decoration: underline; text-decoration-color: #c0d1cb; text-underline-offset: 3px; }
+.research-references a:hover { color: #1e5052; text-decoration-color: currentColor; }
+.research-track-core { margin-top: 42px; }
+.research-disclaimer { display: grid; grid-template-columns: 170px 1fr; gap: 20px; margin-top: 28px; padding: 18px 20px; background: #e8eeeb; border: 1px solid #d2dcd7; }
+.research-disclaimer>b { color: #607a75; font: 8px var(--mono); letter-spacing: .8px; }
+.research-disclaimer p { margin: 0; color: #687781; font-size: 9px; line-height: 1.8; }
+@media (max-width: 980px) {
+  .research-intro { gap: 35px; }
+  .research-signals { grid-template-columns: repeat(2,1fr); }
+  .research-card { padding: 18px; }
+  .research-card h4 { font-size: 16px; }
+  .flow-node { min-height: 74px; padding: 7px 4px; }
+  .flow-node b { font-size: 8px; }
+  .flow-node em { font-size: 6px; }
+}
+@media (max-width: 720px) {
+  .research-intro { grid-template-columns: 1fr; gap: 18px; padding: 35px 0 27px; }
+  .research-intro h2 { font-size: 37px; letter-spacing: -1.8px; }
+  .research-method { grid-template-columns: 1fr 1fr; }
+  .research-method>div, .research-method>div+div { padding: 13px 8px 13px 0; border-bottom: 1px solid #d5ddda; }
+  .research-method>div:nth-child(2n) { padding-left: 10px; border-right: 0; }
+  .research-method>div:nth-last-child(-n+2) { border-bottom: 0; }
+  .research-method small { font-size: 8px; }
+  .research-signal-heading { font-size: 7px; }
+  .research-signals { grid-template-columns: 1fr 1fr; }
+  .research-signals article { min-height: 145px; padding: 13px; }
+  .research-signals strong { font-size: 23px; }
+  .research-signals p { font-size: 8px; }
+  .research-signals small { font-size: 6.5px; }
+  .research-track-heading { display: block; padding-top: 22px; }
+  .research-track-heading h3 { font-size: 23px; }
+  .research-track-heading>p { margin-top: 10px; }
+  .research-grid { grid-template-columns: 1fr; }
+  .research-card { padding: 18px 16px; }
+  .research-card h4 { font-size: 18px; }
+  .research-summary { font-size: 10.5px; }
+  .flow-diagram { grid-template-columns: 1fr; gap: 3px; }
+  .flow-node { min-height: 50px; padding: 7px 10px; display: grid; grid-template-columns: 75px 1fr 1fr; align-items: center; gap: 7px; }
+  .flow-node small, .flow-node b, .flow-node em { margin: 0; }
+  .flow-node small { font-size: 7px; }
+  .flow-node b { font-size: 9px; }
+  .flow-node em { font-size: 7px; }
+  .flow-arrow { transform: rotate(90deg); height: 13px; font-size: 10px; }
+  .research-disclaimer { grid-template-columns: 1fr; gap: 8px; padding: 15px; }
+}
