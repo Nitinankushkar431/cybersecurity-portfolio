@@ -1,6 +1,6 @@
 # Nitin Ankushkar — Cybersecurity & Product Security Portfolio
 
-A custom-coded, responsive portfolio built with semantic HTML, CSS and vanilla JavaScript. It is a static site: no framework, build tool, package manager or server-side runtime is required.
+A custom-coded professional portfolio presenting 9+ years of experience across product security, threat analysis, application and device security, avionics assurance, cloud infrastructure and security operations.
 
 ## Repository
 
@@ -8,14 +8,16 @@ A custom-coded, responsive portfolio built with semantic HTML, CSS and vanilla J
 
 ## Run locally
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser; or run a local server from the repository root:
+1. Clone or download this repository.
+2. Open `index.html` in a modern browser, or run a local static server from the repository root:
 
    ```bash
    python -m http.server 8000
    ```
 
 3. Open `http://localhost:8000`.
+
+No framework, build tool, package manager or server-side runtime is required.
 
 ## Repository structure
 
@@ -31,15 +33,17 @@ A custom-coded, responsive portfolio built with semantic HTML, CSS and vanilla J
 
 ## Design and implementation
 
-The visual direction is an editorial engineering portfolio: charcoal canvas, warm-paper sections, acid-lime and amber accents, oversized typography, asymmetrical portrait composition and evidence-led project cards. The layout includes responsive breakpoints, a mobile navigation toggle, visible keyboard focus and reduced-motion support.
+The site uses a restrained editorial engineering system: deep navy, warm neutral surfaces, muted teal and brass accents, clear type hierarchy, structured career timelines and evidence-led case studies. It is implemented with semantic HTML, responsive CSS and vanilla JavaScript.
 
-## Content and confidentiality
+Accessibility and interaction considerations include a mobile navigation toggle, keyboard-visible focus states, a skip link, semantic sections and reduced-motion support.
 
-- Employment case studies are sanitised. Client identities, proprietary architectures, internal findings and confidential deliverables are intentionally omitted.
-- The original resume PDF and the detailed project-notes Markdown are not included in this public repository. The source documents contain details that should not be published verbatim.
-- The USD 43M programme-extension claim is excluded pending explicit public-use approval.
-- Future individual projects remain a placeholder until their scope and actual implementation status are provided. Planning-stage concepts must not be represented as completed work.
-- The website does not claim that the independent roadmap projects are implemented, tested or released unless their status is updated with supporting evidence.
+## Experience content
+
+- Cyient: seven case-study groupings covering commercial-vehicle TARA, healthcare device Bluetooth assessment, embedded POS cryptography, automotive perception TARA, Android/ECU security testing, four avionics software-assurance programmes and an airborne security assessment.
+- Redcentric: three distinct roles covering network operations and VoIP delivery, cloud infrastructure/server engineering, and SOC detection and response.
+- DXC Technology: application and infrastructure support, incident lifecycle coordination and service reporting.
+
+Project descriptions use industry and system-level labels. Customer identities, proprietary architecture, internal findings, vulnerabilities and confidential deliverables are intentionally excluded. The USD 43M programme-extension claim remains excluded pending explicit public-use approval.
 
 ## Independent engineering roadmap
 
@@ -50,15 +54,24 @@ The visual direction is an editorial engineering portfolio: charcoal canvas, war
 | SOC Detection Engineering Lab | Planned |
 | Cloud Security Posture Platform | Planned |
 
-## Before publishing
+These independent projects are separate from employment case studies. The website does not represent planned work as implemented, tested or released.
 
-- Review all profile text, project summaries, contact details and public claims.
-- Verify the portrait and external links.
-- Test at desktop and mobile widths in current browsers.
-- Check keyboard navigation, visible focus, contrast and image loading.
-- Enable GitHub Pages for this repository using the `main` branch and `/ (root)` as the source.
-- Verify the published URL after GitHub Pages finishes building.
+## Review checklist
 
-## Current status
+- Verify profile content, metrics, technology names, public contact details and external links.
+- Review the site at desktop, tablet and mobile widths.
+- Check keyboard navigation, focus visibility, colour contrast, portrait cropping and content wrapping.
+- Confirm the latest GitHub Pages deployment after each content update.
 
-Source files are committed to the `main` branch. GitHub Pages has not yet been enabled; browser/device visual review is still pending.
+## Deployment
+
+GitHub Pages is configured for the `main` branch at the repository root. The expected site URL is:
+
+https://nitinankushkar431.github.io/cybersecurity-portfolio/
+
+## Content safeguards
+
+- Employment and independent portfolio work are clearly separated.
+- Client identities, proprietary designs, confidential details, credentials, production logs and personal data are not published.
+- Only documented outcomes are shown; claims requiring approval remain excluded.
+- AUTOSAR, CAN and UDS are intentionally excluded from public professional positioning.
