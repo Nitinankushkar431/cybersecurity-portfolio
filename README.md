@@ -75,3 +75,24 @@ https://nitinankushkar431.github.io/cybersecurity-portfolio/
 - Client identities, proprietary designs, confidential details, credentials, production logs and personal data are not published.
 - Only documented outcomes are shown; claims requiring approval remain excluded.
 - Only skills and technologies supported by documented work are presented as professional capabilities.
+
+
+## Security Research & Architecture Briefs
+
+The website includes ten problem-led research briefs in two tracks:
+
+- **AI & autonomous systems:** agentic AI/MCP supply-chain abuse, RAG knowledge-base poisoning, Shadow AI data leakage, deepfake identity fraud, and machine-speed automated exploitation.
+- **Enterprise & core cybersecurity:** malware-free identity/NHI abuse, cloud misconfiguration, software supply-chain security, IT/OT and connected-product exposure, and post-quantum cryptographic readiness.
+
+Each brief contains a concise problem description, a conceptual attack or data-flow schematic, an architecture response, a verification focus and source links. These are research and design analyses, not claims about a specific customer's production system or incidents.
+
+### Research source baseline
+
+- PwC, *2027 Global Digital Trust Insights — India Edition*, published December 1, 2026. The release describes a survey of 99 Indian business and technology leaders conducted May–July 2026.
+- ISC2, *India's Cybersecurity Workforce: Skills, AI and Retention Challenges*, published September 24, 2026. India findings draw on 524 cybersecurity professionals within the global 2025 workforce study.
+- DSCI / SANS, *Indian Cyber Security Skilling Landscape 2025–2026*, published May 1, 2026. Enterprise and service-provider findings are kept distinct.
+- CrowdStrike, *2026 Global Threat Report*, describing activity observed during 2025.
+- OWASP Agentic Applications Top 10 (2026), OWASP MCP Security Cheat Sheet and RAG Security Cheat Sheet.
+- NIST SP 800-204D (2024), NIST SP 800-207 (2020), NIST SP 800-82 Rev. 4 Initial Public Draft (September 2026), NIST IR 8547 (October 2026), and FDA medical-device cybersecurity guidance (February 2026).
+
+Survey percentages retain their original respondent context and are not treated as universal incident rates. NIST SP 800-82 Rev. 4 is labelled as an initial public draft, not a final publication. The diagrams are conceptual reference flows and require system-specific threat modelling, safety analysis and validation before implementation.
