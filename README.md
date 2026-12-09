@@ -74,4 +74,4 @@ https://nitinankushkar431.github.io/cybersecurity-portfolio/
 - Employment and independent portfolio work are clearly separated.
 - Client identities, proprietary designs, confidential details, credentials, production logs and personal data are not published.
 - Only documented outcomes are shown; claims requiring approval remain excluded.
-- AUTOSAR, CAN and UDS are intentionally excluded from public professional positioning.
+- Only skills and technologies supported by documented work are presented as professional capabilities.
