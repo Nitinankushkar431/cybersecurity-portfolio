@@ -390,3 +390,87 @@ img { display: block; max-width: 100%; }
   .flow-arrow { transform: rotate(90deg); height: 13px; font-size: 10px; }
   .research-disclaimer { grid-template-columns: 1fr; gap: 8px; padding: 15px; }
 }
+
+
+/* Final research-section typography and spacing pass */
+.research-section { padding-top: 100px; padding-bottom: 108px; }
+.research-intro { gap: 58px; padding: 54px 0 42px; }
+.research-intro-copy p { font-size: 13px; line-height: 1.85; margin-bottom: 14px; }
+.research-intro-copy p:first-child { font-size: 15px; line-height: 1.75; }
+.research-method { margin-bottom: 44px; }
+.research-method>div { padding-top: 19px; padding-bottom: 19px; }
+.research-method b { font-size: 13px; }
+.research-method small { font-size: 10px; }
+.research-signal-heading { font-size: 8px; margin-bottom: 14px; }
+.research-signals { gap: 12px; }
+.research-signals article { min-height: 164px; padding: 19px; }
+.research-signals p { font-size: 10px; line-height: 1.7; }
+.research-signals small { font-size: 8px; line-height: 1.55; }
+.research-method-note { font-size: 10px; line-height: 1.75; margin: 14px 0 48px; }
+.research-track-heading { padding: 30px 0 20px; margin: 8px 0 18px; gap: 44px; }
+.research-track-heading h3 { font-size: 29px; }
+.research-track-heading>p { font-size: 11px; line-height: 1.8; }
+.research-grid { gap: 16px; align-items: stretch; }
+.research-card { padding: 25px 24px 22px; }
+.research-card-top { flex-wrap: wrap; align-items: baseline; font-size: 8px; }
+.research-card-top span:last-child { text-align: right; }
+.research-card h4 { margin: 18px 0 11px; font-size: 20px; line-height: 1.32; letter-spacing: -.5px; }
+.research-summary { font-size: 11.5px; line-height: 1.85; }
+.research-context { margin-top: 17px; padding: 14px 15px; }
+.research-context>b, .research-controls>b, .research-validation>b { font-size: 8px; margin-bottom: 7px; }
+.research-context p { font-size: 10.5px; line-height: 1.8; }
+.research-figure { margin-top: 17px; padding: 14px 12px 12px; }
+.research-figure figcaption { margin-bottom: 12px; font-size: 8px; line-height: 1.5; }
+.flow-diagram { gap: 4px; }
+.flow-node { min-height: 78px; padding: 9px 7px; }
+.flow-node small { font-size: 7px; }
+.flow-node b { font-size: 9.5px; line-height: 1.35; }
+.flow-node em { font-size: 7px; line-height: 1.4; }
+.flow-arrow { font-size: 13px; }
+.research-controls, .research-validation { margin-top: 16px; }
+.research-controls p, .research-validation p { font-size: 10px; line-height: 1.8; }
+.research-validation { padding-top: 14px; }
+.research-references { gap: 8px 15px; margin-top: 17px; padding-top: 14px; }
+.research-references a { font-size: 9px; line-height: 1.6; }
+.research-track-core { margin-top: 48px; }
+.research-disclaimer { grid-template-columns: 185px 1fr; gap: 25px; margin-top: 34px; padding: 22px 24px; }
+.research-disclaimer>b { font-size: 8px; line-height: 1.7; }
+.research-disclaimer p { font-size: 10px; line-height: 1.85; }
+@media (max-width: 980px) {
+  .research-intro { gap: 35px; }
+  .research-card { padding: 21px; }
+  .research-card h4 { font-size: 18px; }
+  .research-summary { font-size: 11px; }
+  .research-context p { font-size: 10px; }
+  .flow-node { min-height: 78px; padding: 7px 4px; }
+  .flow-node b { font-size: 8px; }
+  .flow-node em { font-size: 6.5px; }
+}
+@media (max-width: 720px) {
+  .research-section { padding-top: 70px; padding-bottom: 76px; }
+  .research-intro { padding: 36px 0 28px; gap: 18px; }
+  .research-intro-copy p, .research-intro-copy p:first-child { font-size: 12px; line-height: 1.8; }
+  .research-method { margin-bottom: 32px; }
+  .research-method b { font-size: 12px; }
+  .research-method small { font-size: 9px; }
+  .research-signals { gap: 9px; }
+  .research-signals article { min-height: 150px; padding: 14px; }
+  .research-signals p { font-size: 9px; }
+  .research-signals small { font-size: 7px; }
+  .research-method-note { margin-bottom: 34px; font-size: 9px; }
+  .research-track-heading { padding: 22px 0 16px; margin-bottom: 14px; }
+  .research-track-heading h3 { font-size: 23px; }
+  .research-grid { gap: 13px; }
+  .research-card { padding: 20px 18px 18px; }
+  .research-card h4 { margin-top: 14px; font-size: 19px; }
+  .research-summary { font-size: 11.5px; line-height: 1.8; }
+  .research-context { padding: 12px 13px; }
+  .research-context p, .research-controls p, .research-validation p { font-size: 10.5px; line-height: 1.8; }
+  .research-figure { padding: 12px 10px; }
+  .flow-node { min-height: 54px; grid-template-columns: 78px 1fr 1fr; padding: 8px 10px; }
+  .flow-node small { font-size: 7px; }
+  .flow-node b { font-size: 9px; }
+  .flow-node em { font-size: 7px; }
+  .research-references a { font-size: 9px; }
+  .research-disclaimer { grid-template-columns: 1fr; gap: 9px; padding: 16px; }
+}
