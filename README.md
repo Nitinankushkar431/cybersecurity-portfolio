@@ -96,3 +96,8 @@ Each brief contains a concise problem description, a conceptual attack or data-f
 - NIST SP 800-204D (2024), NIST SP 800-207 (2020), NIST SP 800-82 Rev. 4 Initial Public Draft (September 2026), NIST IR 8547 (October 2026), and FDA medical-device cybersecurity guidance (February 2026).
 
 Survey percentages retain their original respondent context and are not treated as universal incident rates. NIST SP 800-82 Rev. 4 is labelled as an initial public draft, not a final publication. The diagrams are conceptual reference flows and require system-specific threat modelling, safety analysis and validation before implementation.
+
+
+## Page structure
+
+The professional profile, experience, capabilities, leadership, recognition, independent engineering work and contact information lead into **Security Research & Architecture Briefs** as the final content section. The research area is intentionally placed last so the professional experience is established before the reader reaches the problem-led architecture analysis.
